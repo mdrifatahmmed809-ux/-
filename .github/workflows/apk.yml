@@ -1,4 +1,4 @@
-name: Build APK v2
+name: Build APK v3
 on: [push, workflow_dispatch]
 jobs:
   build:
@@ -6,6 +6,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - run: unzip -o FloatMail.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
